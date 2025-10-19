@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=CharCounter
+comment0.text=\n\ This\ class\ asks\ for\ a\ string\ and\ then\ asks\ the\ user\ to\ select\ a\ character\ to\ be\ assesed.\ Then\ it\ counts\n\ how\ many\ of\ that\ character\ exists\ in\ the\ string.\n\n\ @author\ Arturo\ Rivera\ Jr.\n\ @since\ 10/7/2025\n\ @version\ v1.0\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

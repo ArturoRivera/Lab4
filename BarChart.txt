@@ -1,0 +1,7 @@
+Number 1 is: 520
+Number 2 is: 568
+Number 3 is: 443
+NUMBER BAR CHART
+Number 1: *****
+Number 2: *****
+Number 3: ****

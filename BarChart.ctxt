@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=BarChart
+comment0.text=\n\ This\ class\ generates\ three\ random\ numbers\ and\ then\ creates\ a\ bar\ chart\ that\ has\ one\ star\ for\ every\n\ 100s\ in\ the\ randomly\ generated\ number.\n\n\ @author\ Arturo\ Rivera\ Jr.\n\ @since\ 10/7/2025\n\ @version\ v1.0\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
